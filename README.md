@@ -1,6 +1,6 @@
-# FollowSpotControl — выпуски
+# FollowSpotControl
 
-Здесь лежат только установщики FollowSpotControl и описание каждой версии.
+Установщики FollowSpotControl и описание каждой версии.
 Отсюда программа узнаёт о новых версиях и ставит их сама:
 Settings → Preferences → Updates.
 
@@ -9,8 +9,7 @@ Settings → Preferences → Updates.
 Откройте [последний выпуск](../../releases/latest) и скачайте файл для своей
 системы.
 
-FollowSpotControl бесплатен; при установке он показывает лицензионное
-соглашение (EULA). Сайт —
+FollowSpotControl бесплатен.; Сайт —
 [followspotcontrol.stagevision.kz](https://followspotcontrol.stagevision.kz).
 
 - **macOS** — `FollowSpotControl.<версия>.dmg` для Mac на Apple Silicon,
